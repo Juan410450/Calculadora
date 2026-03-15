@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#121212"
+    android:padding="30dp">
+
+    <TextView
+        android:id="@+id/txtResultado"
+        android:layout_width="match_parent"
+        android:layout_height="196dp"
+        android:gravity="bottom|end"
+        android:padding="16dp"
+        android:text="@string/zero"
+        android:textColor="#FFFFFF"
+        android:textSize="40sp" />
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="4">
+
+        <Button android:id="@+id/btn7" android:text="@string/seven"/>
+        <Button android:id="@+id/btn8" android:text="@string/eight"/>
+        <Button android:id="@+id/btn9" android:text="@string/nine"/>
+        <Button android:id="@+id/btnDivide" android:text="@string/divide"
+            tools:ignore="VisualLintBounds" />
+
+        <Button android:id="@+id/btn4" android:text="@string/four"/>
+        <Button android:id="@+id/btn5" android:text="@string/five"/>
+        <Button android:id="@+id/btn6" android:text="@string/six"/>
+        <Button android:id="@+id/btnMultiply" android:text="@string/multiply"
+            tools:ignore="VisualLintBounds" />
+
+        <Button android:id="@+id/btn1" android:text="@string/one"/>
+        <Button android:id="@+id/btn2" android:text="@string/two"/>
+        <Button android:id="@+id/btn3" android:text="@string/three"/>
+        <Button android:id="@+id/btnSubtract" android:text="@string/subtract"
+            tools:ignore="VisualLintBounds" />
+
+        <Button
+            android:id="@+id/btn0"
+            android:text="@string/zero"
+            tools:ignore="DuplicateSpeakableTextCheck" />
+        <Button android:id="@+id/btnDot" android:text="@string/dot"/>
+        <Button android:id="@+id/btnEquals" android:text="@string/equals"/>
+        <Button android:id="@+id/btnAdd" android:text="@string/add"
+            tools:ignore="VisualLintBounds" />
+
+        <Button
+            android:id="@+id/btnClear"
+            android:layout_width="wrap_content"
+            android:text="@string/C" />
+    </GridLayout>
+
+</LinearLayout>
